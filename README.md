@@ -1,20 +1,30 @@
-# React Context API Sample
+# React Single Page Application (SPA)
 
-This is a simple sample project demonstrating how to use **React Context API**  
-to manage state globally without props drilling.
+This is a simple **Single Page Application** built with React and React Router.  
+The project includes basic navigation between pages and a custom 404 page.
 
-## Features
-- Add users with a form
-- Display users in a list
-- Context API with `useContext` + `useState`
+---
 
-## Components
-- `UserProvider`: Provides context
-- `UsersForm`: Add new users
-- `UsersList`: Show users
-- `UsersPage`: Combine components
+## ✨ Features
+- SPA structure with React Router
+- Responsive and minimal navigation menu
+- Pages: Home, Courses, Products, About Us
+- Custom 404 page
+- Clean CSS with root variables
 
-## Run Project
+---
+
+## 📂 Project Structure
 ```bash
-npm install
-npm run dev
+src/
+ ├── components/
+ │    └── NavBar.jsx
+ ├── pages/
+ │    ├── HomePage.jsx
+ │    ├── CoursesPage.jsx
+ │    ├── ProductsPage.jsx
+ │    ├── AboutUsPage.jsx
+ │    └── PageNotFound.jsx
+ ├── App.jsx
+ ├── main.jsx
+ └── index.css
